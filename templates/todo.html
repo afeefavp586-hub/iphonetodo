@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Todo</title>
+
+<link rel="stylesheet" href="{{ url_for('static',filename='style.css') }}">
+
+</head>
+
+<body>
+
+<nav>
+
+<h2> Apple Todo</h2>
+
+<div>
+
+<a href="/">Home</a>
+
+<a href="/todo">Todo Store</a>
+
+<a href="/about">About</a>
+
+</div>
+
+</nav>
+
+<div class="container">
+
+<h1>Your Tasks</h1>
+
+<form method="POST">
+
+<input
+type="text"
+name="task"
+placeholder="Add New Task"
+required>
+
+<button>Add</button>
+
+</form>
+
+{% for task in todos %}
+
+<div class="card">
+
+{% if task.done %}
+
+<p class="done">{{ task.text }}</p>
+
+{% else %}
+
+<p>{{ task.text }}</p>
+
+{% endif %}
+
+<div>
+
+<a href="/complete/{{loop.index0}}">
+
+Complete
+
+</a>
+
+<a href="/delete/{{loop.index0}}">
+
+Delete
+
+</a>
+
+</div>
+
+</div>
+
+{% endfor %}
+
+</div>
+
+</body>
+
+</html>

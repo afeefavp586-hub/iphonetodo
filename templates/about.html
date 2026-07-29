@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>About</title>
+
+<link rel="stylesheet" href="{{ url_for('static',filename='style.css') }}">
+
+</head>
+
+<body>
+
+<nav>
+
+<h2> Apple Todo</h2>
+
+<div>
+
+<a href="/">Home</a>
+
+<a href="/todo">Todo Store</a>
+
+<a href="/about">About</a>
+
+</div>
+
+</nav>
+
+<section class="about">
+
+<h1>About Apple Todo</h1>
+
+<p>
+
+Apple Todo is a beautiful productivity website inspired by the Apple Store.
+
+This project is built using Flask without any database.
+
+</p>
+
+<img src="{{ url_for('static', filename='images.jpeg') }}" alt="iPhone">
+
+</section>
+
+</body>
+
+</html>

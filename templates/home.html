@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Apple Todo</title>
+
+<link rel="stylesheet" href="{{ url_for('static',filename='style.css') }}">
+
+</head>
+<body>
+
+<nav>
+
+<h2> Apple Todo</h2>
+
+<div>
+
+<a href="/">Home</a>
+
+<a href="/todo">Todo Store</a>
+
+<a href="/about">About</a>
+
+</div>
+
+</nav>
+
+<section class="hero">
+
+<div>
+
+<h1>Think Different.</h1>
+
+<p>Organize your life the Apple way.</p>
+
+<a href="/todo" class="btn">Start Planning</a>
+
+</div>
+
+<img src="{{ url_for('static',filename='iphone.png') }}">
+
+</section>
+
+</body>
+</html>
